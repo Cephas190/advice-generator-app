@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: "Manrope", sans-serif;
+  --main-bgcolour: hsl(218, 23%, 16%);
+  --container-bg-colour: hsl(217, 19%, 24%);
+  --blue-900-colour: hsl(217, 19%, 24%);
+  --main-quote-colour: hsl(193, 38%, 86%);
+  --dice-circle-colour: hsl(150, 100%, 66%);
+  --margin-inline-quote-hrline: 12px;
+}
+
+body {
+  background-color: var(--main-bgcolour);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  min-height: 100svh;
+}
+
+.container {
+  margin: 150px;
+  background-color: var(--blue-900-colour);
+  max-inline-size: 350px;
+  min-block-size: fit-content;
+  padding: 1px;
+  border-radius: 0.5em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+@media (min-width: 24em) and (max-width: 90em) {
+  container {
+    max-inline-size: 90%;
+    min-block-size: fit-content;
+  }
+
+  .dice-cube + img {
+    background-image: url(images/pattern-divider-desktop.svg);
+    background-size: cover;
+  }
+}
+
+.title-text {
+  color: var(--dice-circle-colour);
+  margin-block: 1rem;
+  font-size: 0.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5em;
+}
+
+.quote-container {
+  margin-inline: var(--margin-inline-quote-hrline);
+  display: flex;
+  flex-direction: column;
+}
+
+.quote-text {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--main-quote-colour);
+  align-self: center;
+  letter-spacing: 1px;
+}
+
+/* .horizontal-styling {
+  margin-inline: var(--margin-inline-quote-hrline);
+} */
+
+/* img["images/pattern-divider-mobile.svg"] {
+  position: relative;
+} */
+
+.dice-circle {
+  height: 35px;
+  width: 35px;
+  background-color: var(--dice-circle-colour);
+  border-radius: 50%;
+  /* position: absolute; */
+}
+
+/* TODO */
+/* 
+1. position the dice inside the circle
+2. align circle to the margin of the container
+3. insert hover states
+4.add git 
+5. upload online
+*/
+footer {
+  color: var(--main-quote-colour);
+}
+
+.attribution {
+  color: white;
+}
+
+.attribution a {
+  color: white;
+}
